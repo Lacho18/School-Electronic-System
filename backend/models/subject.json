@@ -1,0 +1,8 @@
+{
+    "id": "bigint",
+    "teacher_id": "bigint",
+    "credits": "integer",
+    "hours": "integer",
+    "wayToPass": " character varying(255)",
+    "name": "text"
+}

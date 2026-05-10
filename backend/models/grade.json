@@ -1,0 +1,7 @@
+{
+    "id": "bigint",
+    "grade": "double precision",
+    "isPassed": "boolean",
+    "student_id": "bigint",
+    "subject_id": "bigint"
+}

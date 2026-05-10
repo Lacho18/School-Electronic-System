@@ -1,0 +1,7 @@
+{
+    "id": "bigint",
+    "sender_id": "bigint",
+    "receiver_id": "bigint",
+    "content": "character varying(255)",
+    "sendDate": "date"
+}

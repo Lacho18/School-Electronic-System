@@ -1,0 +1,36 @@
+.main-home-header-div {
+    width: 100%;
+    height: 75px;
+    background-color: #151515;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 20px;
+    box-sizing: border-box;
+}
+
+.name-image {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.name-image>img {
+    width: 75px;
+    height: 50px;
+}
+
+.menu-box {
+    width: 200px;
+    height: 250px;
+    border: 1px solid black;
+    background-color: #4e4e4e;
+    border: 1px solid #373737;
+    position: absolute;
+    top: 10%;
+    border-radius: 18px;
+    padding: 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}

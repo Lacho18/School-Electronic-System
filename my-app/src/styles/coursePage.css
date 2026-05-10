@@ -1,0 +1,124 @@
+.main-course-page {
+    height: 100%;
+    display: flex;
+}
+
+.course-nav {
+    width: 8%;
+    height: 100%;
+    background-color: #4e4e4e;
+    border: 3px solid #373737;
+    display: flex;
+    gap: 10px;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    padding: 10px 0;
+    box-sizing: border-box;
+}
+
+.course-nav-button {
+    width: 80%;
+    height: 100px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: #353535;
+}
+
+.course-nav-button>img {
+    width: 100%;
+    height: 40%;
+}
+
+.channels-main-div {
+    width: 100%;
+    height: 100%;
+    display: flex;
+}
+
+.channels-selection-view {
+    width: 25%;
+    background-color: #323232;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding-top: 20px;
+}
+
+.subject-on-channel-main-div {
+    width: 75%;
+    background-color: #9d9d9d;
+}
+
+.subject-on-channel-main-div img {
+    width: 75pxx;
+    height: 50px;
+}
+
+.subject-channel-header {
+    display: flex;
+    justify-content: space-between;
+    height: 15%;
+    padding: 0 20px;
+    box-sizing: border-box;
+    align-self: center;
+    border: 4px solid #797979;
+    border-bottom-left-radius: 18px;
+    border-bottom-right-radius: 18px;
+}
+
+.subject-channel-header>p {
+    font-size: 2em;
+    font-weight: bold;
+}
+
+.channel-view-box {
+    padding: 10px;
+    box-sizing: border-box;
+    height: 73%;
+}
+
+.input-channel-box {
+    height: 7%;
+    display: flex;
+}
+
+.input-channel-box input {
+    width: 90%;
+    background-color: #c1c1c1;
+    color: black;
+}
+
+.input-channel-box button {
+    width: 10%;
+}
+
+.main-file-view-div {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.file-line {
+    display: flex;
+    width: 75%;
+    height: 75px;
+    border: 1px solid black;
+    margin: 5px;
+    padding: 5px;
+    box-sizing: border-box;
+    border-radius: 7px;
+    align-items: center;
+    gap: 25px;
+}
+
+.file-img-div>img {
+    width: 50px;
+    height: 50px;
+}
+
+.a-download-link {
+    cursor: pointer;
+    text-decoration: underline;
+}

@@ -1,0 +1,12 @@
+{
+    "id": "bigint",
+    "firstName": "character varying(255)",
+    "lastName": "character varying(255)",
+    "yearsOld": "integer",
+    "dateOfBirth": "date",
+    "colorTheme": "character varying(255)",
+    "email": "character varying(255)",
+    "password": "character varying(255)",
+    "role": "character varying(255)",
+    "image": "text"
+}

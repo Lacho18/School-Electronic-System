@@ -1,0 +1,5 @@
+{
+    "id": "bigint",
+    "subject_id": "bigint",
+    "course_id": "bigint"
+}

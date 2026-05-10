@@ -1,0 +1,92 @@
+.main-create-course-div {
+    width: 75%;
+    height: auto;
+    position: relative;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+    align-items: center;
+}
+
+.create-course-title {
+    text-align: center;
+    font-size: 2em;
+    font-weight: bold;
+}
+
+.main-create-course-div label {
+    padding-top: 10px;
+    color: #fff;
+}
+
+.main-create-course-div button {
+    width: 150px;
+}
+
+.error-message {
+    color: red;
+    font-size: medium;
+}
+
+.note-text {
+    font-size: small;
+    font-style: italic;
+    margin-top: -18px;
+    opacity: 0.8;
+}
+
+ul {
+    border: 1px solid #ccc;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    max-height: 150px;
+    overflow-y: auto;
+    z-index: 10;
+}
+
+li {
+    padding: 8px;
+    cursor: pointer;
+}
+
+li:hover {
+    background-color: #646cff;
+}
+
+.add-subject-button {
+    width: 20px;
+    height: 50px;
+    font-size: larger;
+    font-weight: bold;
+    align-self: center;
+    margin-top: 10px;
+    margin-bottom: 20px;
+    position: relative;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.subject-selection-view {
+    display: flex;
+    justify-content: center;
+}
+
+.subject-selection-view>p {
+    text-align: center;
+    border: 1px solid white;
+    padding: 7px;
+}
+
+.remove-subject-button {
+    width: 50px;
+    font-weight: bold;
+    cursor: pointer;
+    color: red;
+}
+
+.remove-subject-button:hover {
+    background-color: #fe7373;
+}

@@ -1,0 +1,12 @@
+{
+    "id": "bigint",
+    "name": "character varying(255)",
+    "qualification": "character varying(255)",
+    "numberOfHours": "integer",
+    "price": "double precision",
+    "beginning": "date",
+    "end": "date",
+    "duration": "integer",
+    "description": "character varying(255)",
+    "image": "text"
+}
